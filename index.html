@@ -239,6 +239,31 @@ section{position:relative}
   background:linear-gradient(90deg,color-mix(in srgb,var(--ember) 12%,transparent),transparent 85%);
   border-radius:0 12px 12px 0;font-family:"Do Hyeon",sans-serif;font-size:18px;line-height:1.45;
 }
+.timeline{display:grid;gap:12px;margin-top:26px}
+.tcard{
+  display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;align-items:start;
+  background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--shadow);
+}
+.tcard .yr{
+  font-family:"Black Han Sans","Do Hyeon",sans-serif;font-size:21px;line-height:1.1;
+  color:var(--ember-2);padding-top:2px;
+}
+.tcard h3{font-size:18px;margin-bottom:4px}
+.tcard p{font-size:13.5px;color:var(--muted);line-height:1.6}
+.pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
+.pillar{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 14px;box-shadow:var(--shadow)}
+.pillar .no{font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--ember-2);margin-bottom:4px}
+.pillar h4{font-family:"Do Hyeon",sans-serif;font-weight:400;font-size:17px;margin-bottom:4px}
+.pillar p{font-size:12.5px;color:var(--muted);line-height:1.55}
+.founder-box{
+  margin-top:20px;padding:20px 18px;border-radius:var(--radius);
+  background:linear-gradient(135deg,var(--surface-2),var(--surface));
+  border:1px solid var(--line);box-shadow:var(--shadow);
+}
+.founder-box .fk{font-size:11.5px;font-weight:800;letter-spacing:.14em;color:var(--ember-2);margin-bottom:6px}
+.founder-box h3{font-size:21px;margin-bottom:8px}
+.founder-box p{font-size:14.5px;color:var(--muted);line-height:1.75}
+.founder-box strong{color:var(--text)}
 
 /* ---------- menu ---------- */
 .menu-grid{display:grid;gap:14px}
@@ -440,6 +465,9 @@ html.js .reveal.in{opacity:1;transform:none}
   .hero-inner{padding:20px 32px 56px}
   .wrap{padding:0 32px}
   .story-grid{grid-template-columns:1.05fr .95fr;gap:40px}
+  .timeline{grid-template-columns:repeat(3,1fr);gap:16px}
+  .tcard{grid-template-columns:1fr;gap:6px;padding:20px}
+  .pillars{grid-template-columns:repeat(4,1fr);gap:14px}
   .menu-grid{grid-template-columns:repeat(2,1fr);gap:18px}
   .mcard{grid-template-columns:1fr;gap:0;padding:0;align-self:stretch}
   .mcard .ph{width:100%;height:auto;aspect-ratio:16/10;border-radius:0}
@@ -540,19 +568,57 @@ html.js .reveal.in{opacity:1;transform:none}
   <section class="sec" aria-label="대봉족 이야기">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="sec-kicker">OUR STORY</span>
-        <h2>화덕 불향이 만든<br>겉바속촉 족발</h2>
+        <span class="sec-kicker">BRAND STORY</span>
+        <h2>2014년부터 이어온<br>화덕족발의 기준</h2>
+        <p class="sub">삶고 끝내는 족발이 아니라, 화덕 불 앞을 지킨 12년의 고집으로 만듭니다.</p>
       </div>
       <div class="story-grid">
         <figure class="story-photo reveal">
           <img src="img/jokbal-charcoal.jpg" alt="대봉족 족발을 정성껏 손질하는 모습" loading="lazy" width="1080" height="660">
-          <figcaption class="tag">대봉족 화덕족발</figcaption>
+          <figcaption class="tag">매일 직접 손질해 화덕에 굽는 대봉족 본점</figcaption>
         </figure>
         <div class="story-copy reveal">
-          <p><strong>대봉족</strong>은 대구 남구 봉덕동, 중동교 인근 봉덕맛길에서 2014년 문을 연 화덕족발 전문점입니다. 일반적인 삶은 족발이 아닌, <strong>화덕에서 기름기를 쏙 빼고 구워낸 족발</strong>을 냅니다.</p>
-          <p>겉은 바삭하고 속은 촉촉한 식감에 은은한 화덕 불향이 배어, 한 번 맛보면 다시 찾게 되는 메뉴입니다. 오리지널부터 바베큐·마늘·불족발까지 취향대로 골라 즐길 수 있습니다.</p>
-          <p class="story-quote">“기름기 쏙 빠진 화덕족발, 오늘 저녁은 대봉족입니다.”</p>
+          <p><strong>대봉족</strong>은 2014년 대구 대봉동에서 첫 화덕의 불을 지핀 뒤, 지금의 남구 봉덕동 봉덕맛길 본점까지 12년째 한 자리를 지켜온 화덕족발 전문점입니다.</p>
+          <p>기름지고 느끼할 수 있는 일반 삶은 족발의 한계를 넘기 위해, <strong>정성껏 삶아낸 족발을 뜨거운 화덕에서 한 번 더 구워 기름기를 쏙 빼는 방식</strong>을 고집해 왔습니다. 2017년 KBS 2TV 생생정보 방송 이후에도 단골손님들이 다시 찾는 이유는 결국 이 한결같은 불맛입니다.</p>
+          <p class="story-quote">“기름기 쏙 빠진 겉바속촉 화덕족발, 한 번 드시면 단골이 됩니다.”</p>
         </div>
+      </div>
+
+      <div class="timeline reveal">
+        <div class="tcard">
+          <span class="yr">2014</span>
+          <div>
+            <h3>대구 대봉족 첫 오픈</h3>
+            <p>‘기름기 뺀 화덕족발’ 하나로 대봉동에서 첫 문을 열었습니다.</p>
+          </div>
+        </div>
+        <div class="tcard">
+          <span class="yr">2017</span>
+          <div>
+            <h3>KBS 2TV 생생정보 381회</h3>
+            <p>겉바속촉 화덕족발 맛집으로 방송에 소개되며 대구를 대표하는 족발집으로 자리 잡았습니다.</p>
+          </div>
+        </div>
+        <div class="tcard">
+          <span class="yr">NOW</span>
+          <div>
+            <h3>봉덕맛길 본점 · 매일 17~24시</h3>
+            <p>홀 식사부터 정성스런 포장·배달까지, 매일 같은 불 온도로 손님을 맞습니다.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pillars reveal">
+        <div class="pillar"><p class="no">01 · FIRE</p><h4>화덕 2차 직화</h4><p>불필요한 기름은 빼고 껍질은 바삭, 속살은 촉촉하게</p></div>
+        <div class="pillar"><p class="no">02 · FRESH</p><h4>매일 직접 손질</h4><p>영업 시작 전 직접 손질해 신선한 식감 유지</p></div>
+        <div class="pillar"><p class="no">03 · CHOICE</p><h4>4가지 시그니처</h4><p>오리지널·바베큐·마늘·불족 취향별 반반 조합</p></div>
+        <div class="pillar"><p class="no">04 · SPACE</p><h4>홀 · 포장 · 배달</h4><p>넓은 홀 식사부터 꼼꼼한 포장, 전 배달앱 운영</p></div>
+      </div>
+
+      <div class="founder-box reveal">
+        <p class="fk">🏀 OWNER &amp; REFEREE</p>
+        <h3>코트 위 심판의 공정함 그대로, 화덕 앞에서도</h3>
+        <p>대봉족 사장님은 지금도 농구 코트 위에서 직접 뛰고, 공정한 판정을 내리는 <strong>농구 동호인이자 심판</strong>입니다. 코트에서 룰과 정직한 땀을 무엇보다 중요하게 여기듯, 가게에서도 <strong>정량·원칙·화덕 온도</strong>만큼은 타협하지 않는다는 마음으로 매일 저녁 손님을 맞습니다.</p>
       </div>
     </div>
   </section>
