@@ -366,6 +366,13 @@ section{position:relative}
 }
 .tcard h3{font-size:18px;margin-bottom:4px}
 .tcard p{font-size:13.5px;color:var(--muted);line-height:1.6}
+.tcard .kbs-secret{margin-top:12px;padding:12px 14px;border-radius:12px;background:linear-gradient(135deg,color-mix(in srgb,var(--ember) 13%,transparent),transparent 85%);border:1px solid color-mix(in srgb,var(--ember) 32%,var(--line))}
+.tcard .kbs-secret .tk{font-family:"Do Hyeon",sans-serif;font-size:14.5px;color:var(--ember-2);letter-spacing:.02em;margin-bottom:4px}
+.tcard .kbs-secret p{font-size:13.5px;color:var(--muted);line-height:1.7}
+.tcard .kbs-secret strong{color:var(--text);font-weight:700}
+.kbs-video-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;margin-top:12px;border-radius:12px;font-size:14px;font-weight:700;color:#fff;background:linear-gradient(135deg,#F48C06 0%,#E85D04 100%);box-shadow:0 8px 20px rgba(232,93,4,.32), inset 0 1px 0 rgba(255,255,255,.26);transition:transform .15s ease}
+.kbs-video-btn:active{transform:scale(.97)}
+.kbs-video-btn svg{width:17px;height:17px;flex:none}
 .pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
 .pillar{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 14px;box-shadow:var(--shadow)}
 .pillar .no{font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--ember-2);margin-bottom:4px}
@@ -762,6 +769,14 @@ html.js .reveal.in{opacity:1;transform:none}
           <div>
             <h3>KBS 2TV 생생정보 381회</h3>
             <p>겉바속촉 화덕족발 맛집으로 방송에 소개되며 대구를 대표하는 족발집으로 자리 잡았습니다.</p>
+            <div class="kbs-secret">
+              <p class="tk">방송에서 공개된, 야들야들한 비결</p>
+              <p><strong>맥주·소주·쌀뜨물</strong>을 넣고 30분간 삶아 핏물·잡내·불순물을 제거한 뒤, <strong>21가지 한약재와 각종 채소, 고소한 땅콩가루</strong>를 더한 비법 육수에 물엿 대신 <strong>갱엿</strong>을 넣어 부드럽고 야들야들한 식감을 살립니다.</p>
+            </div>
+            <a class="kbs-video-btn" href="https://youtu.be/0cCN9P6KANo" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8zM10 15.5v-7l6 3.5-6 3.5z"/></svg>
+              생생정보통 출연 영상 보기
+            </a>
           </div>
         </div>
         <div class="tcard">
