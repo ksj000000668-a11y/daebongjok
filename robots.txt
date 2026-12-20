@@ -1,0 +1,37 @@
+# 대봉족 본점 공식 홈페이지 robots.txt
+# 모든 검색엔진(네이버 Yeti 포함)과 AI 검색 크롤러를 허용합니다.
+
+User-agent: *
+Allow: /
+
+# 네이버 검색
+User-agent: Yeti
+Allow: /
+
+# 다음 / 카카오 검색
+User-agent: Daum
+Allow: /
+User-agent: Daumoa
+Allow: /
+
+# Google 검색
+User-agent: Googlebot
+Allow: /
+
+# 생성형 AI 검색 크롤러
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://ksj000000668-a11y.github.io/daebongjok/sitemap.xml
