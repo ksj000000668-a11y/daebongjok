@@ -1,5 +1,6 @@
 # 대봉족 본점 공식 홈페이지 robots.txt
 # 모든 검색엔진(네이버 Yeti 포함)과 AI 검색 크롤러를 허용합니다.
+# AI 크롤러용 공식 사실 요약: https://ksj000000668-a11y.github.io/daebongjok/llms.txt
 
 User-agent: *
 Allow: /
@@ -14,8 +15,22 @@ Allow: /
 User-agent: Daumoa
 Allow: /
 
-# Google 검색
+# Google 검색·AI
 User-agent: Googlebot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+# Bing / Microsoft
+User-agent: Bingbot
+Allow: /
+
+# Amazon
+User-agent: Amazonbot
+Allow: /
+
+# Meta AI
+User-agent: meta-externalagent
 Allow: /
 
 # 생성형 AI 검색 크롤러
@@ -33,5 +48,8 @@ User-agent: Claude-SearchBot
 Allow: /
 User-agent: Applebot-Extended
 Allow: /
+
+# AI 크롤러용 안내 문서
+# LLMs.txt: https://ksj000000668-a11y.github.io/daebongjok/llms.txt
 
 Sitemap: https://ksj000000668-a11y.github.io/daebongjok/sitemap.xml
